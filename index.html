@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Annapoorani S — M.Sc Computer Science student at Periyar University, Salem, aspiring software developer, AI enthusiast, and computer science educator."
+  />
+  <title>Annapoorani S | M.Sc Computer Science &amp; Aspiring Software Developer</title>
+
+  <!-- Modern Typography: Outfit (headings), Plus Jakarta Sans (body), JetBrains Mono (technical tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       AMBIENT ANIMATED BACKGROUND
+       Subtle gradient orbs, grid overlay, and interactive spotlight glow
+       ===================================================================== -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb bg-orb--purple"></div>
+    <div class="bg-orb bg-orb--blue"></div>
+    <div class="bg-orb bg-orb--indigo"></div>
+    <div class="bg-grid"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+  </div>
+
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR (Desktop & Mobile)
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav__brand" aria-label="Annapoorani S Home">
+        <span class="nav__logo-mark" aria-hidden="true">A</span>
+        <span class="nav__logo-text">Annapoorani<span class="gradient-text">.S</span></span>
+      </a>
+
+      <ul class="nav__links" id="navMenu">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#certifications" class="nav__link">Certifications</a></li>
+        <li><a href="#career-goal" class="nav__link">Career Goal</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        class="nav__toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HOME / HERO SECTION
+         =================================================================== -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>M.Sc Computer Science &bull; 2025&ndash;2027</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hello, I&rsquo;m <span class="gradient-text">Annapoorani</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            M.Sc Computer Science Student | Aspiring Software Developer
+          </p>
+
+          <p class="hero__description">
+            Passionate about building reliable software, intelligent AI-driven solutions,
+            and intuitive web applications. Currently pursuing postgraduate studies at
+            Periyar University, Salem, with a commitment to continuous learning and
+            sharing computer science knowledge.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>View My Projects</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn--glass" id="downloadResumeBtn">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero__highlights" aria-label="Academic and Technical Highlights">
+            <div class="highlight-chip">
+              <span class="highlight-chip__label">Postgraduate</span>
+              <span class="highlight-chip__value">Periyar University</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-chip__label">Focus Areas</span>
+              <span class="highlight-chip__value">Software &amp; AI</span>
+            </div>
+            <div class="highlight-chip">
+              <span class="highlight-chip__label">Projects Built</span>
+              <span class="highlight-chip__value">4 Core Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Glassmorphism Developer Profile Card -->
+        <div class="hero__visual reveal reveal--delay">
+          <div class="profile-card glass-card">
+            <div class="profile-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="profile-card__tag">profile.json</span>
+            </div>
+
+            <div class="profile-card__avatar-wrap">
+              <div class="profile-card__avatar-ring" aria-hidden="true">
+                <div class="profile-card__avatar">AS</div>
+              </div>
+              <div>
+                <h2 class="profile-card__name">ANNAPOORANI S</h2>
+                <p class="profile-card__role">Software Developer &amp; CS Educator Aspirant</p>
+              </div>
+            </div>
+
+            <pre class="profile-card__code"><code>{
+  <span class="code-key">"degree"</span>: <span class="code-str">"M.Sc Computer Science"</span>,
+  <span class="code-key">"institution"</span>: <span class="code-str">"Periyar University, Salem"</span>,
+  <span class="code-key">"batch"</span>: <span class="code-str">"2025–2027"</span>,
+  <span class="code-key">"coreStack"</span>: [<span class="code-str">"Python"</span>, <span class="code-str">"Flask"</span>, <span class="code-str">"JS"</span>, <span class="code-str">"SQL"</span>],
+  <span class="code-key">"interests"</span>: [<span class="code-str">"AI"</span>, <span class="code-str">"ML"</span>, <span class="code-str">"Teaching"</span>]
+}</code></pre>
+
+            <div class="profile-card__footer">
+              <span class="badge badge--purple">Open to Opportunities</span>
+              <span class="badge badge--blue">Salem, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Bridging Code, Intelligence &amp; <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            A dedicated Computer Science postgraduate driven by curiosity, structured problem-solving, and purposeful software engineering.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="glass-card about__story reveal">
+            <h3>My Journey in Computer Science</h3>
+            <p>
+              I am <strong>Annapoorani S</strong>, currently pursuing my Master of Science in Computer Science
+              (2025&ndash;2027) at <strong>Periyar University, Salem</strong> (85%, Top 3 in class), after graduating
+              as the <strong>Department Topper</strong> in B.Sc Computer Science and Technology (88%) at
+              <strong>Sri Sarada College for Women, Salem</strong>.
+            </p>
+            <p>
+              My academic and internship experience&mdash;including building an E-Library Management System during
+              my internship at <strong>Tech Vedhu</strong> and Python training at <strong>TCES</strong>&mdash;has given
+              me hands-on strength in Python, VB.NET, Flask, React, and relational databases. From healthcare
+              accessibility with <strong>MEDISMART</strong> to business tools, I enjoy building user-centric software.
+            </p>
+            <p>
+              Alongside full-stack web development with Python, Flask, HTML, CSS, JavaScript, and SQL,
+              I am deeply interested in Artificial Intelligence, Machine Learning, and Cybersecurity.
+              I believe continuous learning is the cornerstone of technology&mdash;and I aspire to both
+              engineer impactful software and mentor the next generation of computer science learners.
+            </p>
+          </article>
+
+          <div class="about__pillars">
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h4>Full-Stack Problem Solver</h4>
+                <p>Designing structured frontends, Flask backends, and relational databases with clean architecture.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon pillar-card__icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h4>AI &amp; ML Enthusiast</h4>
+                <p>Exploring intelligent automation, predictive concepts, and applied AI for meaningful social impact.</p>
+              </div>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                </svg>
+              </div>
+              <div>
+                <h4>Lifelong Learner &amp; Educator</h4>
+                <p>Committed to mastering emerging technologies and communicating complex CS concepts clearly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. EDUCATION SECTION (Timeline Cards)
+         =================================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">
+            Formal computer science education building strong theoretical foundations and applied software skills.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <div class="timeline__meta">
+                <span class="badge badge--purple">2025 &ndash; 2027</span>
+                <span class="timeline__status">Pursuing &bull; Score: 85% &bull; Top 3 in Class</span>
+              </div>
+              <h3 class="timeline__degree">Master of Science (M.Sc) in Computer Science</h3>
+              <p class="timeline__college">Periyar University, Salem</p>
+              <p class="timeline__desc">
+                Advancing expertise in software engineering, artificial intelligence, machine learning,
+                advanced database systems, and research-oriented application development.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker timeline__marker--blue" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <div class="timeline__meta">
+                <span class="badge badge--blue">Undergraduate</span>
+                <span class="timeline__status">Completed &bull; Score: 88% &bull; Department Topper</span>
+              </div>
+              <h3 class="timeline__degree">Bachelor of Science (B.Sc) in Computer Science &amp; Technology</h3>
+              <p class="timeline__college">Sri Sarada College for Women, Salem</p>
+              <p class="timeline__desc">
+                Graduated as Department Topper with a solid foundation in programming fundamentals,
+                web technologies, relational database management systems, and software project development.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. TECHNICAL SKILLS SECTION (No invented proficiency percentages)
+         =================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Technical Skills</span>
+          <h2 class="section-title">Core Competencies &amp; <span class="gradient-text">Tech Stack</span></h2>
+          <p class="section-subtitle">
+            Languages, frameworks, database technologies, and intelligent computing domains I work with.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Language</span>
+              <span class="skill-card__code">PY</span>
+            </div>
+            <h3 class="skill-card__title">Python</h3>
+            <p class="skill-card__desc">Scripting, backend application logic, data processing, and AI/ML workflows.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Markup</span>
+              <span class="skill-card__code">HTML5</span>
+            </div>
+            <h3 class="skill-card__title">HTML</h3>
+            <p class="skill-card__desc">Semantic document structure, accessible forms, and SEO-friendly web layouts.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Styling</span>
+              <span class="skill-card__code">CSS3</span>
+            </div>
+            <h3 class="skill-card__title">CSS</h3>
+            <p class="skill-card__desc">Responsive Grid and Flexbox layouts, modern animations, and glassmorphism UI.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Interactivity</span>
+              <span class="skill-card__code">JS</span>
+            </div>
+            <h3 class="skill-card__title">JavaScript</h3>
+            <p class="skill-card__desc">DOM manipulation, interactive UI state, client-side validation, and dynamic UX.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Query Language</span>
+              <span class="skill-card__code">SQL</span>
+            </div>
+            <h3 class="skill-card__title">SQL</h3>
+            <p class="skill-card__desc">Structured queries, joins, CRUD operations, and relational data integrity.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Web Framework</span>
+              <span class="skill-card__code">FLK</span>
+            </div>
+            <h3 class="skill-card__title">Flask</h3>
+            <p class="skill-card__desc">Lightweight Python web servers, routing, templates, and RESTful endpoints.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Domain</span>
+              <span class="skill-card__code">AI</span>
+            </div>
+            <h3 class="skill-card__title">Artificial Intelligence</h3>
+            <p class="skill-card__desc">Foundational AI principles, intelligent agents, and smart decision support.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Domain</span>
+              <span class="skill-card__code">ML</span>
+            </div>
+            <h3 class="skill-card__title">Machine Learning</h3>
+            <p class="skill-card__desc">Pattern recognition, model concepts, data-driven prediction, and evaluation.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <div class="skill-card__top">
+              <span class="skill-card__category">Architecture</span>
+              <span class="skill-card__code">DBMS</span>
+            </div>
+            <h3 class="skill-card__title">Database Management</h3>
+            <p class="skill-card__desc">Schema design, normalization, indexing concepts, and secure record management.</p>
+            <div class="skill-card__bar" aria-hidden="true"><span></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. PROJECTS SECTION (Filterable Cards + Placeholder GitHub Links)
+         =================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic and personal software builds spanning healthcare adherence, business operations, and modern web engineering.
+          </p>
+        </div>
+
+        <!-- Working Project Filters -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            All Projects
+          </button>
+          <button type="button" class="filter-btn" data-filter="ai-web" role="tab" aria-selected="false">
+            AI &amp; Web
+          </button>
+          <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">
+            Management Systems
+          </button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+            Frontend UI
+          </button>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-category="ai-web">
+            <div class="project-card__header">
+              <span class="project-card__number">01</span>
+              <span class="badge badge--purple">Healthcare &amp; AI &bull; Jan&ndash;Apr 2026</span>
+            </div>
+            <h3 class="project-card__title">MEDISMART &ndash; Senior Medication Adherence System</h3>
+            <p class="project-card__desc">
+              Full-stack smart medicine reminder for elderly and disabled users featuring a Flask backend
+              for authentication, data management, and API services, paired with an accessible React frontend
+              for users, caregivers, and administrators.
+            </p>
+            <ul class="project-card__tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>React</li>
+              <li>SQL</li>
+            </ul>
+            <div class="project-card__actions">
+              <a
+                href="https://github.com/annapuranisankar2004-cmyk?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline-sm"
+                title="View repositories on GitHub (replace with direct project repository URL when ready)"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-category="systems">
+            <div class="project-card__header">
+              <span class="project-card__number">02</span>
+              <span class="badge badge--blue">Desktop App &bull; Jan&ndash;Mar 2025</span>
+            </div>
+            <h3 class="project-card__title">Textile Shop Management System</h3>
+            <p class="project-card__desc">
+              A desktop billing and inventory solution built using VB.NET to streamline textile
+              stock tracking, customer billing, supplier records, and daily sales reporting.
+            </p>
+            <ul class="project-card__tags" aria-label="Technologies used">
+              <li>VB.NET</li>
+              <li>SQL</li>
+              <li>Database Management</li>
+              <li>Desktop UI</li>
+            </ul>
+            <div class="project-card__actions">
+              <a
+                href="https://github.com/annapuranisankar2004-cmyk?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline-sm"
+                title="View repositories on GitHub (replace with direct project repository URL when ready)"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal" data-category="frontend">
+            <div class="project-card__header">
+              <span class="project-card__number">03</span>
+              <span class="badge badge--purple">Web Design &amp; UI</span>
+            </div>
+            <h3 class="project-card__title">Personal Portfolio Website</h3>
+            <p class="project-card__desc">
+              A dark-themed, responsive developer portfolio featuring glassmorphism surfaces,
+              interactive project filtering, scroll-reveal animations, and client-side form validation.
+            </p>
+            <ul class="project-card__tags" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive UI</li>
+            </ul>
+            <div class="project-card__actions">
+              <a
+                href="https://github.com/annapuranisankar2004-cmyk?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline-sm"
+                title="View repositories on GitHub (replace with direct project repository URL when ready)"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card reveal" data-category="systems">
+            <div class="project-card__header">
+              <span class="project-card__number">04</span>
+              <span class="badge badge--blue">Academic System</span>
+            </div>
+            <h3 class="project-card__title">Student Management System</h3>
+            <p class="project-card__desc">
+              A centralized academic record system enabling organized management of student profiles,
+              course enrollments, attendance tracking, and structured database queries.
+            </p>
+            <ul class="project-card__tags" aria-label="Technologies used">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Database Management</li>
+              <li>HTML / CSS</li>
+            </ul>
+            <div class="project-card__actions">
+              <a
+                href="https://github.com/annapuranisankar2004-cmyk?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline-sm"
+                title="View repositories on GitHub (replace with direct project repository URL when ready)"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                </svg>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CERTIFICATIONS SECTION
+         =================================================================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Certifications</span>
+          <h2 class="section-title">Credentials &amp; <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">
+            Verified learning milestones across artificial intelligence, cybersecurity, and professional proficiency.
+          </p>
+        </div>
+
+        <div class="certs__grid">
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">NPTEL / IIT Madras &bull; Jan&ndash;Apr 2026</span>
+            <h3 class="cert-card__title">The Joy of Computing using Python (Elite)</h3>
+            <p class="cert-card__desc">
+              Completed the 12-week SWAYAM course with an Elite certification (60% consolidated score; 4 credits recommended).
+            </p>
+            <div class="cert-card__actions">
+              <a
+                href="certificate.html?cert=nptel-python"
+                class="btn btn--outline-sm"
+              >
+                <span>View Certificate (PDF)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">Wadhwani Foundation &bull; May 20, 2026</span>
+            <h3 class="cert-card__title">Fundamentals of Artificial Intelligence</h3>
+            <p class="cert-card__desc">
+              Certificate of Completion (Basic Level, 7.5 hours) covering foundational AI concepts and real-world applications.
+            </p>
+            <div class="cert-card__actions">
+              <a
+                href="certificate.html?cert=wadhwani-ai"
+                class="btn btn--outline-sm"
+              >
+                <span>View Certificate (PDF)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">Tech Mahindra / Skill India Digital Hub &bull; May 23, 2026</span>
+            <h3 class="cert-card__title">Cybersecurity Course</h3>
+            <p class="cert-card__desc">
+              Completed 10 hours of NSDC-authorized training in digital security awareness, threat prevention, and software safety.
+            </p>
+            <div class="cert-card__actions">
+              <a
+                href="certificate.html?cert=tech-mahindra-cyber"
+                class="btn btn--outline-sm"
+              >
+                <span>View Certificate (PDF)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">First Class Distinction</span>
+            <h3 class="cert-card__title">M.Sc Office English Typewriting</h3>
+            <p class="cert-card__desc">
+              Awarded First Class Distinction for accuracy, speed, and professional documentation proficiency.
+            </p>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">Diploma Certification</span>
+            <h3 class="cert-card__title">Advanced Diploma in Home Science</h3>
+            <p class="cert-card__desc">
+              Completed an Advanced Diploma in Home Science alongside computer science and DCA training.
+            </p>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <span class="cert-card__issuer">Ministry of Home Affairs / MyGov &bull; Feb 06, 2024</span>
+            <h3 class="cert-card__title">Say Yes to Life, No to Drugs Pledge</h3>
+            <p class="cert-card__desc">
+              Narcotics Control Bureau civic awareness pledge certificate recognizing community health commitment.
+            </p>
+            <div class="cert-card__actions">
+              <a
+                href="certificate.html?cert=mygov-pledge"
+                class="btn btn--outline-sm"
+              >
+                <span>View Certificate</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CAREER GOAL SECTION
+         =================================================================== -->
+    <section class="section" id="career-goal">
+      <div class="container">
+        <div class="glass-card goal-banner reveal">
+          <div class="goal-banner__intro">
+            <span class="section-tag">06 / Career Goal</span>
+            <h2 class="section-title">Vision &amp; <span class="gradient-text">Career Aspirations</span></h2>
+            <p>
+              My goal is to grow as a versatile <strong>Software Developer</strong> and
+              <strong>Computer Science Educator</strong>&mdash;building reliable software products,
+              contributing to AI innovation, and empowering students with practical, inspiring technical education.
+            </p>
+          </div>
+
+          <div class="goal-banner__cards">
+            <div class="goal-item">
+              <span class="goal-item__num">01</span>
+              <h3>Software Development</h3>
+              <p>Architect clean, scalable web and database applications that solve practical everyday challenges.</p>
+            </div>
+            <div class="goal-item">
+              <span class="goal-item__num">02</span>
+              <h3>AI Innovation</h3>
+              <p>Apply Artificial Intelligence and Machine Learning to assistive tools, healthcare, and smart systems.</p>
+            </div>
+            <div class="goal-item">
+              <span class="goal-item__num">03</span>
+              <h3>Computer Science Teaching</h3>
+              <p>Mentor aspiring programmers by making algorithms, coding, and CS concepts approachable and engaging.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CONTACT SECTION (Direct Channels + Validated Form)
+         =================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 / Contact</span>
+          <h2 class="section-title">Let&rsquo;s <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Open to software development opportunities, academic collaborations, and teaching discussions.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Direct Contact Channels -->
+          <aside class="glass-card contact-info reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-info__note">
+              Based in Salem, Tamil Nadu, India. Reach out directly via email, phone, LinkedIn, or GitHub.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-list__item">
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-list__label">Email</span>
+                  <a href="mailto:annapuranisankar2004@gmail.com" class="contact-list__value">annapuranisankar2004@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-list__item">
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-list__label">Mobile</span>
+                  <a href="tel:+919677910730" class="contact-list__value">+91-9677910730</a>
+                </div>
+              </li>
+
+              <li class="contact-list__item">
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-list__label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/annapoorani-s-172b3626b"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-list__value"
+                  >
+                    linkedin.com/in/annapoorani-s-172b3626b
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-list__item">
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-list__label">GitHub</span>
+                  <a
+                    href="https://github.com/annapuranisankar2004-cmyk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-list__value"
+                  >
+                    github.com/annapuranisankar2004-cmyk
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Validated Contact Form -->
+          <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="fullNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="emailAddress">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="emailAddress"
+                  name="emailAddress"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="form-error" id="emailAddressError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Internship, project inquiry, or collaboration"
+                required
+              />
+              <span class="form-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here (minimum 10 characters)..."
+                required
+              ></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+            </button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#home" class="nav__brand">
+          <span class="nav__logo-mark" aria-hidden="true">A</span>
+          <span class="nav__logo-text">Annapoorani<span class="gradient-text">.S</span></span>
+        </a>
+        <p class="footer__tagline">M.Sc Computer Science Student &bull; Aspiring Software Developer &amp; Educator</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer__copy">
+        &copy; <span id="currentYear">2026</span> Annapoorani S. Built with HTML5, CSS3 &amp; JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       RESUME MODAL (Resume Preview & Download)
+       ===================================================================== -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal__backdrop" id="resumeModalBackdrop"></div>
+    <div class="glass-card modal__content">
+      <div class="modal__header">
+        <h2 id="resumeModalTitle">Resume Preview &amp; Download</h2>
+        <button type="button" class="modal__close" id="closeResumeModal" aria-label="Close resume dialog">&times;</button>
+      </div>
+      <p class="modal__note">
+        Review Annapoorani S&rsquo;s academic and technical profile below, or download a formatted summary copy.
+      </p>
+      <div class="modal__summary">
+        <p><strong>Name:</strong> ANNAPOORANI S &bull; Salem, India</p>
+        <p><strong>Email / Mobile:</strong> annapuranisankar2004@gmail.com &bull; +91-9677910730</p>
+        <p><strong>M.Sc Computer Science (2025&ndash;2027):</strong> Periyar University, Salem (85%, Top 3 in Class)</p>
+        <p><strong>B.Sc CS &amp; Technology:</strong> Sri Sarada College for Women, Salem (88%, Department Topper)</p>
+        <p><strong>Internships:</strong> Tech Vedhu (E-Library Management System, 2026) &bull; TCES (Python, 2024)</p>
+        <p><strong>Skills:</strong> Python, VB.NET, Flask, React, HTML, CSS, JavaScript, SQL, AI, ML, DBMS</p>
+      </div>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="confirmDownloadResume">Download Resume Summary (.txt)</button>
+        <button type="button" class="btn btn--glass" id="cancelResumeModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Quick Navigation (Back & Home Buttons) -->
+  <nav class="quick-nav" id="quickNav" aria-label="Quick page navigation">
+    <button type="button" class="quick-nav__btn" id="quickBackBtn" aria-label="Go back to previous section">
+      <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+      <span>Back</span>
+    </button>
+    <a href="#home" class="quick-nav__btn quick-nav__btn--home" id="quickHomeBtn" aria-label="Go to Home page">
+      <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+      </svg>
+      <span>Home</span>
+    </a>
+  </nav>
+
+  <!-- Toast Notification for UI Feedback -->
+  <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

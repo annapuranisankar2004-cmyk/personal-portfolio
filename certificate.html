@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificate Viewer | Annapoorani S</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb bg-orb--purple"></div>
+    <div class="bg-orb bg-orb--blue"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Navigation Bar with Back & Home Page Buttons -->
+  <header class="site-header is-scrolled cert-header">
+    <nav class="nav container" aria-label="Certificate Navigation">
+      <div class="cert-viewer__nav-group">
+        <button type="button" class="btn btn--glass btn--nav-sm" id="certBackBtn">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span>Back</span>
+        </button>
+
+        <a href="index.html#home" class="btn btn--primary btn--nav-sm" id="certHomeBtn">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+          </svg>
+          <span>Home Page</span>
+        </a>
+      </div>
+
+      <a href="index.html#home" class="nav__brand" aria-label="Annapoorani S Portfolio Home">
+        <span class="nav__logo-mark" aria-hidden="true">A</span>
+        <span class="nav__logo-text">Annapoorani<span class="gradient-text">.S</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="cert-viewer container" id="certViewer">
+    <div class="glass-card cert-viewer__card">
+      <div class="cert-viewer__header">
+        <div>
+          <span class="section-tag" id="certViewerIssuer">Verified Credential</span>
+          <h1 class="cert-viewer__title" id="certViewerTitle">Certificate Preview</h1>
+        </div>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm" id="certRawLink">
+          <span>Open File Directly</span>
+        </a>
+      </div>
+
+      <div class="cert-viewer__frame" id="certFrameContainer">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
